@@ -9,6 +9,6 @@ XY.bin where X is the number of the file in sequence starting with 0 and Y is an
 
 Note:  
 Decoding of the data is a 2-stage process consisting of:
-1. Parsing - splitting binary files into separate data series binaries having their respected timestamps extracted from the file metadata to its name.
-2. Decoding - translating the data series binary files into respected data series files in the correlated physical units.
+1. [Parsing](https://github.com/ASD-Alexander-Schwartz-Developments/Vesper-Binary-Parse/wiki/Parsing) - splitting binary files into separate data series binaries having their respected timestamps extracted from the file metadata to its name.
+2. [Decoding](https://github.com/ASD-Alexander-Schwartz-Developments/Vesper-Binary-Parse/wiki/Decoding) - translating the data series binary files into respected data series files in the correlated physical units.
 
